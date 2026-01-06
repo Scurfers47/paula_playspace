@@ -1,0 +1,253 @@
+{
+  "type": "mural",
+  "version": "1.0",
+  "objects": [
+
+    {
+      "type": "frame",
+      "title": "1. Context & Background",
+      "x": 0,
+      "y": 0,
+      "width": 900,
+      "height": 600
+    },
+    {
+      "type": "sticky",
+      "text": "What is the initial idea or opportunity?",
+      "color": "yellow",
+      "x": 50,
+      "y": 80
+    },
+    {
+      "type": "sticky",
+      "text": "What triggered this exploration?",
+      "color": "yellow",
+      "x": 50,
+      "y": 160
+    },
+    {
+      "type": "sticky",
+      "text": "What assumptions already exist?",
+      "color": "yellow",
+      "x": 50,
+      "y": 240
+    },
+    {
+      "type": "sticky",
+      "text": "What constraints or boundaries do we know?",
+      "color": "yellow",
+      "x": 50,
+      "y": 320
+    },
+
+    {
+      "type": "frame",
+      "title": "2. Target User / Customer",
+      "x": 1000,
+      "y": 0,
+      "width": 900,
+      "height": 600
+    },
+    {
+      "type": "sticky",
+      "text": "Who is the primary user?",
+      "color": "green",
+      "x": 1050,
+      "y": 80
+    },
+    {
+      "type": "sticky",
+      "text": "What jobs are they trying to get done?",
+      "color": "yellow",
+      "x": 1050,
+      "y": 160
+    },
+    {
+      "type": "sticky",
+      "text": "What motivates them?",
+      "color": "green",
+      "x": 1050,
+      "y": 240
+    },
+    {
+      "type": "sticky",
+      "text": "What frustrates them?",
+      "color": "pink",
+      "x": 1050,
+      "y": 320
+    },
+
+    {
+      "type": "frame",
+      "title": "3. Problem Discovery",
+      "x": 0,
+      "y": 700,
+      "width": 900,
+      "height": 600
+    },
+    {
+      "type": "sticky",
+      "text": "What problems do users face today?",
+      "color": "orange",
+      "x": 50,
+      "y": 780
+    },
+    {
+      "type": "sticky",
+      "text": "What unmet needs exist?",
+      "color": "orange",
+      "x": 50,
+      "y": 860
+    },
+    {
+      "type": "sticky",
+      "text": "What workarounds do users rely on?",
+      "color": "orange",
+      "x": 50,
+      "y": 940
+    },
+    {
+      "type": "sticky",
+      "text": "What evidence do we have?",
+      "color": "orange",
+      "x": 50,
+      "y": 1020
+    },
+
+    {
+      "type": "frame",
+      "title": "4. Problem Prioritization",
+      "x": 1000,
+      "y": 700,
+      "width": 900,
+      "height": 600
+    },
+    {
+      "type": "text",
+      "text": "Impact vs Frequency Matrix",
+      "x": 1050,
+      "y": 780
+    },
+    {
+      "type": "shape",
+      "shape": "rectangle",
+      "x": 1050,
+      "y": 820,
+      "width": 600,
+      "height": 400
+    },
+    {
+      "type": "text",
+      "text": "Dot Voting Area",
+      "x": 1700,
+      "y": 780
+    },
+
+    {
+      "type": "frame",
+      "title": "5. Root Cause Exploration",
+      "x": 0,
+      "y": 1400,
+      "width": 900,
+      "height": 600
+    },
+    {
+      "type": "text",
+      "text": "Use 5 Whys or Fishbone Diagram",
+      "x": 50,
+      "y": 1480
+    },
+
+    {
+      "type": "frame",
+      "title": "6. Problem Statement Drafting",
+      "x": 1000,
+      "y": 1400,
+      "width": 900,
+      "height": 600
+    },
+    {
+      "type": "sticky",
+      "text": "[User] needs a way to [need] because [insight].",
+      "color": "blue",
+      "x": 1050,
+      "y": 1480
+    },
+
+    {
+      "type": "frame",
+      "title": "7. Success Criteria",
+      "x": 0,
+      "y": 2100,
+      "width": 900,
+      "height": 600
+    },
+    {
+      "type": "sticky",
+      "text": "What outcomes should improve?",
+      "color": "yellow",
+      "x": 50,
+      "y": 2180
+    },
+    {
+      "type": "sticky",
+      "text": "What metrics would show success?",
+      "color": "yellow",
+      "x": 50,
+      "y": 2260
+    },
+
+    {
+      "type": "frame",
+      "title": "8. Risks & Unknowns",
+      "x": 1000,
+      "y": 2100,
+      "width": 900,
+      "height": 600
+    },
+    {
+      "type": "sticky",
+      "text": "What assumptions need validation?",
+      "color": "red",
+      "x": 1050,
+      "y": 2180
+    },
+    {
+      "type": "sticky",
+      "text": "What risks could derail this?",
+      "color": "red",
+      "x": 1050,
+      "y": 2260
+    },
+
+    {
+      "type": "frame",
+      "title": "9. Next Steps",
+      "x": 0,
+      "y": 2800,
+      "width": 1900,
+      "height": 600
+    },
+    {
+      "type": "sticky",
+      "text": "What research is needed?",
+      "color": "green",
+      "x": 50,
+      "y": 2880
+    },
+    {
+      "type": "sticky",
+      "text": "What experiments should we run?",
+      "color": "green",
+      "x": 50,
+      "y": 2960
+    },
+    {
+      "type": "sticky",
+      "text": "Who owns each action?",
+      "color": "green",
+      "x": 50,
+      "y": 3040
+    }
+  ]
+}
